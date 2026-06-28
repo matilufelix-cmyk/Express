@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Modern Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #333;
+            color: #fff;
+            padding: 15px 0;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-size: 24px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            color: #00adb5;
+        }
+
+        .hero {
+            background: url('https://picsum.photos/1600/600') no-repeat center/cover;
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 40px;
+        }
+
+        .hero p {
+            margin: 10px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #00adb5;
+            color: #fff;
+            text-decoration: none;
+            margin-top: 10px;
+            border-radius: 5px;
+        }
+
+        .section {
+            padding: 40px 0;
+            background: #fff;
+            margin-bottom: 10px;
+        }
+
+        .section h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #f9f9f9;
+            padding: 20px;
+            flex: 1;
+            min-width: 250px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background: #111111;
+            color: #ce1d1d;
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        @media(max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+        <nav>
+            <h1>MySite</h1>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Welcome to My Website</h2>
+        <p>Build something amazing with this template</p>
+        <a href="#" class="btn">Get Started</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <div class="container">
+        <h2>About Us</h2>
+        <p style="text-align:center;">
+            We create modern, responsive websites that look great on all devices.
+        </p>
+    </div>
+</section>
+
+<section id="services" class="section">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Clean and modern designs tailored to your needs.</p>
+            </div>
+            <div class="card">
+                <h3>Development</h3>
+                <p>Fast and responsive websites for sex.</p>
+            </div>
+            <div class="card">
+                <h3>SEO</h3>
+                <p>Improve your visibility and ranking on search engines.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Felix Aron" style="width:100%;padding:10px;margin:5px 0;">
+            <input type="email" placeholder="matilufelix@gmail.com" style="width:100%;padding:10px;margin:5px 0;">
+            <textarea placeholder="Your Message" style="width:100%;padding:10px;margin:5px 0;"></textarea>
+            <button class="btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 MySite. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
+
